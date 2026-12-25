@@ -3,7 +3,7 @@
 A single Python script that prepares 3–5 qubit GHZ states, amplifies gate noise by folding the two-qubit gates, and compares raw, readout-corrected and extrapolated values. It is designed to be frugal with the 10 minutes of QPU time of the free plan.
 
 ## Quick start (Windows PowerShell)
-
+All files are in the `IBM-gzh-zne` folder. Run `cd IBM-gzh-zne` first.
 ```
 python -m venv .venv
 .venv\Scripts\python -m pip install "qiskit>=2.0" qiskit-ibm-runtime qiskit-aer numpy
