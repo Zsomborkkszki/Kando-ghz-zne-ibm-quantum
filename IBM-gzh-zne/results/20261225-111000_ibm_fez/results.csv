@@ -1,0 +1,5 @@
+n,metric,raw,readout_corr,zne_linear,zne_exp,raw_std,readout_corr_std,zne_linear_std,zne_exp_std,correction_suspect
+5,population,0.7431640625,,,,0.006922895640435912,,,,True
+5,x_parity,0.6591796875,,,,0.01245491264847086,,,,True
+5,coherence,0.58876953125,,,,0.0056097459590735265,,,,True
+5,fidelity,0.665966796875,,,,0.004546458561169561,,,,True

@@ -1,0 +1,405 @@
+{
+  "analyzed_at": "2026-12-25T10:08:58+00:00",
+  "results": [
+    {
+      "n": 3,
+      "metric": "population",
+      "raw": 0.946044921875,
+      "readout_corr": 0.983795280666801,
+      "zne_linear": 0.9843910811389941,
+      "zne_exp": 0.9845994428030848,
+      "raw_std": 0.0033170607856629762,
+      "readout_corr_std": 0.004014590068009207,
+      "zne_linear_std": 0.003794779284033784,
+      "zne_exp_std": 0.0038283130765522514,
+      "correction_suspect": false
+    },
+    {
+      "n": 3,
+      "metric": "x_parity",
+      "raw": 0.92724609375,
+      "readout_corr": 1.0022994578398536,
+      "zne_linear": 0.9952607090400496,
+      "zne_exp": 0.9964374361664218,
+      "raw_std": 0.005607745940843642,
+      "readout_corr_std": 0.007521437071402168,
+      "zne_linear_std": 0.007535065217981128,
+      "zne_exp_std": 0.0076046828786243935,
+      "correction_suspect": false
+    },
+    {
+      "n": 3,
+      "metric": "coherence",
+      "raw": 0.90478515625,
+      "readout_corr": 0.9779846269079213,
+      "zne_linear": 0.9729486163089167,
+      "zne_exp": 0.9737733448936847,
+      "raw_std": 0.00360848680937752,
+      "readout_corr_std": 0.005473519682417587,
+      "zne_linear_std": 0.005439513359459854,
+      "zne_exp_std": 0.005482969123967152,
+      "correction_suspect": false
+    },
+    {
+      "n": 3,
+      "metric": "fidelity",
+      "raw": 0.9254150390625,
+      "readout_corr": 0.9808899537873612,
+      "zne_linear": 0.9786698487239555,
+      "zne_exp": 0.9791233345129211,
+      "raw_std": 0.002344947932654227,
+      "readout_corr_std": 0.0038430730758011403,
+      "zne_linear_std": 0.003822828049392645,
+      "zne_exp_std": 0.003845791749620019,
+      "correction_suspect": false
+    },
+    {
+      "n": 4,
+      "metric": "population",
+      "raw": 0.9052734375,
+      "readout_corr": 0.9868688669459628,
+      "zne_linear": 0.992148531507564,
+      "zne_exp": 0.9925307209941435,
+      "raw_std": 0.004226961797443233,
+      "readout_corr_std": 0.0055798445950021045,
+      "zne_linear_std": 0.00579377367303597,
+      "zne_exp_std": 0.005853266598238844,
+      "correction_suspect": false
+    },
+    {
+      "n": 4,
+      "metric": "x_parity",
+      "raw": 0.779296875,
+      "readout_corr": 0.9292412281664049,
+      "zne_linear": 0.9432710314023264,
+      "zne_exp": 0.9445966977510393,
+      "raw_std": 0.009973700032819593,
+      "readout_corr_std": 0.01372769079846353,
+      "zne_linear_std": 0.012547641808977132,
+      "zne_exp_std": 0.012841558782531329,
+      "correction_suspect": false
+    },
+    {
+      "n": 4,
+      "metric": "coherence",
+      "raw": 0.7655029296875,
+      "readout_corr": 0.9127177959073838,
+      "zne_linear": 0.9357938249561196,
+      "zne_exp": 0.9367664249708845,
+      "raw_std": 0.0054641092228057695,
+      "readout_corr_std": 0.008964826942730816,
+      "zne_linear_std": 0.008243483216739724,
+      "zne_exp_std": 0.008345464806625897,
+      "correction_suspect": false
+    },
+    {
+      "n": 4,
+      "metric": "fidelity",
+      "raw": 0.83538818359375,
+      "readout_corr": 0.9497933314266733,
+      "zne_linear": 0.9639711782318418,
+      "zne_exp": 0.9645784194308842,
+      "raw_std": 0.003360792348964766,
+      "readout_corr_std": 0.006019677496470749,
+      "zne_linear_std": 0.00583181189300342,
+      "zne_exp_std": 0.005883044707352896,
+      "correction_suspect": false
+    },
+    {
+      "n": 5,
+      "metric": "population",
+      "raw": 0.7451171875,
+      "readout_corr": null,
+      "zne_linear": null,
+      "zne_exp": null,
+      "raw_std": 0.006850041254295253,
+      "readout_corr_std": null,
+      "zne_linear_std": null,
+      "zne_exp_std": null,
+      "correction_suspect": true
+    },
+    {
+      "n": 5,
+      "metric": "x_parity",
+      "raw": 0.69677734375,
+      "readout_corr": null,
+      "zne_linear": null,
+      "zne_exp": null,
+      "raw_std": 0.010838851470894627,
+      "readout_corr_std": null,
+      "zne_linear_std": null,
+      "zne_exp_std": null,
+      "correction_suspect": true
+    },
+    {
+      "n": 5,
+      "metric": "coherence",
+      "raw": 0.60205078125,
+      "readout_corr": null,
+      "zne_linear": null,
+      "zne_exp": null,
+      "raw_std": 0.00523680481951661,
+      "readout_corr_std": null,
+      "zne_linear_std": null,
+      "zne_exp_std": null,
+      "correction_suspect": true
+    },
+    {
+      "n": 5,
+      "metric": "fidelity",
+      "raw": 0.673583984375,
+      "readout_corr": null,
+      "zne_linear": null,
+      "zne_exp": null,
+      "raw_std": 0.004335554198772632,
+      "readout_corr_std": null,
+      "zne_linear_std": null,
+      "zne_exp_std": null,
+      "correction_suspect": true
+    }
+  ],
+  "per_scale_raw": [
+    {
+      "n": 3,
+      "scale": 1,
+      "population": 0.946044921875,
+      "x_parity": 0.92724609375,
+      "coherence": 0.90478515625,
+      "fidelity": 0.9254150390625
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "population": 0.93701171875,
+      "x_parity": 0.8828125,
+      "coherence": 0.8671875,
+      "fidelity": 0.902099609375
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "population": 0.926025390625,
+      "x_parity": 0.8896484375,
+      "coherence": 0.8701171875,
+      "fidelity": 0.8980712890625
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "population": 0.92333984375,
+      "x_parity": 0.86376953125,
+      "coherence": 0.8623046875,
+      "fidelity": 0.892822265625
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "population": 0.921142578125,
+      "x_parity": 0.86767578125,
+      "coherence": 0.8478190104166666,
+      "fidelity": 0.8844807942708333
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "population": 0.9052734375,
+      "x_parity": 0.779296875,
+      "coherence": 0.7655029296875,
+      "fidelity": 0.83538818359375
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "population": 0.891845703125,
+      "x_parity": 0.75,
+      "coherence": 0.7633056640625,
+      "fidelity": 0.82757568359375
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "population": 0.883544921875,
+      "x_parity": 0.76318359375,
+      "coherence": 0.7452392578125,
+      "fidelity": 0.81439208984375
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "population": 0.872802734375,
+      "x_parity": 0.71728515625,
+      "coherence": 0.7200927734375,
+      "fidelity": 0.79644775390625
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "population": 0.859619140625,
+      "x_parity": 0.6953125,
+      "coherence": 0.6915283203125,
+      "fidelity": 0.77557373046875
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "population": 0.7451171875,
+      "x_parity": 0.69677734375,
+      "coherence": 0.60205078125,
+      "fidelity": 0.673583984375
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "population": 0.728759765625,
+      "x_parity": 0.6455078125,
+      "coherence": 0.58251953125,
+      "fidelity": 0.6556396484375
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "population": 0.717041015625,
+      "x_parity": 0.6357421875,
+      "coherence": 0.56513671875,
+      "fidelity": 0.6410888671875
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "population": 0.71484375,
+      "x_parity": 0.62744140625,
+      "coherence": 0.54375,
+      "fidelity": 0.629296875
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "population": 0.692626953125,
+      "x_parity": 0.5693359375,
+      "coherence": 0.51142578125,
+      "fidelity": 0.6020263671875
+    }
+  ],
+  "per_scale_readout_corr": [
+    {
+      "n": 3,
+      "scale": 1,
+      "population": 0.983795280666801,
+      "x_parity": 1.0022994578398536,
+      "coherence": 0.9779846269079213,
+      "fidelity": 0.9808899537873612
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "population": 0.9740396275601428,
+      "x_parity": 0.9542580831779752,
+      "coherence": 0.9375327624614043,
+      "fidelity": 0.9557861950107736
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "population": 0.9623106435504097,
+      "x_parity": 0.961429823569918,
+      "coherence": 0.9404265624359719,
+      "fidelity": 0.9513686029931908
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "population": 0.9593928069800599,
+      "x_parity": 0.9334047475228677,
+      "coherence": 0.9322445540747886,
+      "fidelity": 0.9458186805274242
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "population": 0.9569197869696974,
+      "x_parity": 0.9379359207192547,
+      "coherence": 0.9166781680590491,
+      "fidelity": 0.9367989775143732
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "population": 0.9868688669459628,
+      "x_parity": 0.9292412281664049,
+      "coherence": 0.9127177959073838,
+      "fidelity": 0.9497933314266733
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "population": 0.9716700193891841,
+      "x_parity": 0.8941780171640126,
+      "coherence": 0.9100819377783405,
+      "fidelity": 0.9408759785837623
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "population": 0.9622046612633569,
+      "x_parity": 0.9100745162475798,
+      "coherence": 0.8889842540018057,
+      "fidelity": 0.9255944576325813
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "population": 0.9504922846526611,
+      "x_parity": 0.8553815163079043,
+      "coherence": 0.8587015327596315,
+      "fidelity": 0.9045969087061463
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "population": 0.9360916736659353,
+      "x_parity": 0.8294125449069448,
+      "coherence": 0.8250242611389389,
+      "fidelity": 0.8805579674024371
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "population": 0.9790320776382317,
+      "x_parity": 1.2329044410546397,
+      "coherence": 1.0635905094775029,
+      "fidelity": 1.0213112935578672
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "population": 0.9523338865174032,
+      "x_parity": 1.1393038221564171,
+      "coherence": 1.0291896238859166,
+      "fidelity": 0.9907617552016599
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "population": 0.9317187543428231,
+      "x_parity": 1.1303955497874727,
+      "coherence": 0.9972920813715629,
+      "fidelity": 0.964505417857193
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "population": 0.9340370142152092,
+      "x_parity": 1.1155091549670137,
+      "coherence": 0.9617858244674744,
+      "fidelity": 0.9479114193413418
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "population": 0.8952470654344792,
+      "x_parity": 1.015022683014689,
+      "coherence": 0.9063836182553174,
+      "fidelity": 0.9008153418448983
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "created_at": "2026-12-25T10:02:20+00:00",
+  "backend": "ibm_fez",
+  "shots": 4096,
+  "scale_factors": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "job_id": "dcn3ubss3rfc73bg611g",
+  "circuits": [
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 14,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 18,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 10,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": null,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "kind": "cal0",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "par",
+      "k": 4
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 21,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "par",
+      "k": 4
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 10,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 9,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 3,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 3,
+      "scale": null,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "kind": "cal0",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 21,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 9,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 6,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 3,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 3,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 3,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 18,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 27,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 4,
+      "scale": null,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "kind": "cal0",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 3,
+      "scale": null,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "kind": "cal1",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 15,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": null,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "kind": "cal1",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 21,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 3,
+      "scale": 1,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 2,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 15,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": null,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "kind": "cal1",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 1,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 3,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 15,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 18,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 21,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 6,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 27,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 4,
+      "scale": 7,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 21,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 9,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 15,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 27,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 14,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 9,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 4,
+      "scale": 5,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 15,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "par",
+      "k": 4
+    },
+    {
+      "n": 5,
+      "scale": 1,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 4,
+      "kind": "par",
+      "k": 4
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 6,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "par",
+      "k": 4
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 3,
+      "scale": 9,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 18,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "par",
+      "k": 3
+    },
+    {
+      "n": 5,
+      "scale": 5,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 20,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 27,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": 7,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 28,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 3,
+      "scale": 1,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 2,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 3,
+      "scale": 1,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 2,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 4,
+      "scale": 3,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 9,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 4,
+      "scale": 9,
+      "phys": [
+        101,
+        116,
+        121,
+        120
+      ],
+      "two_qubit_gates": 27,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 14,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 10,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 3,
+      "scale": 3,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 6,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 5,
+      "scale": 9,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 36,
+      "kind": "par",
+      "k": 0
+    },
+    {
+      "n": 3,
+      "scale": 5,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 10,
+      "kind": "par",
+      "k": 2
+    },
+    {
+      "n": 3,
+      "scale": 1,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 2,
+      "kind": "z",
+      "k": null
+    },
+    {
+      "n": 3,
+      "scale": 7,
+      "phys": [
+        4,
+        3,
+        2
+      ],
+      "two_qubit_gates": 14,
+      "kind": "par",
+      "k": 1
+    },
+    {
+      "n": 5,
+      "scale": 3,
+      "phys": [
+        140,
+        141,
+        142,
+        143,
+        136
+      ],
+      "two_qubit_gates": 12,
+      "kind": "par",
+      "k": 0
+    }
+  ],
+  "submitted_at": "2026-12-25T10:02:21+00:00",
+  "usage": {
+    "qpu_charge_time_seconds": 89,
+    "value": 1.473368,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+      {
+        "value": 1.473368,
+        "unit": "resource_units",
+        "metric": {
+          "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+          "value": 89
+        }
+      }
+    ]
+  }
+}

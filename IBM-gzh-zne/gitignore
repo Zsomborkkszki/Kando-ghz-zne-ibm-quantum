@@ -1,0 +1,4 @@
+apikey*.json
+.venv/
+__pycache__/
+results/*_dryrun/
